@@ -1,4 +1,4 @@
-import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query";
+import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query/react";
 
 const API_KEY = "TehilaKirshtein";
 
@@ -8,7 +8,7 @@ export const calenderApi = createApi({
     baseQuery: fetchBaseQuery({
         baseUrl: "https://adi-teacher-api.onrender.com",
         prepareHeaders: (headers) => {
-            headers.set(x-api-key, API_KEY);
+            headers.set("x-api-key", API_KEY);
             return headers;
         }
     }),

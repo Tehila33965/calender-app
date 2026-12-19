@@ -1,4 +1,5 @@
 import { configureStore } from "@reduxjs/toolkit";
+import { calenderApi } from "./eventsApi";
 
 export const store = configureStore({
     reducer: {
