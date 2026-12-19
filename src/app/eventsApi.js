@@ -2,8 +2,8 @@ import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query/react";
 
 const API_KEY = "TehilaKirshtein";
 
-export const calenderApi = createApi({
-    reducerPath: "calenderApi",
+export const eventsApi = createApi({
+    reducerPath: "eventsApi",
     tagTypes: ["Events"],
     baseQuery: fetchBaseQuery({
         baseUrl: "https://adi-teacher-api.onrender.com",
@@ -28,4 +28,4 @@ export const calenderApi = createApi({
     })
 });
 
-export const { useGetEventsQuery, useAddEventMutation } = calenderApi;
+export const { useGetEventsQuery, useAddEventMutation } = eventsApi;

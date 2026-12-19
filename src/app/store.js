@@ -1,10 +1,10 @@
 import { configureStore } from "@reduxjs/toolkit";
-import { calenderApi } from "./eventsApi";
+import { eventsApi } from "./eventsApi";
 
 export const store = configureStore({
     reducer: {
-        [calenderApi.reducerPath]: calenderApi.reducer,
+        [eventsApi.reducerPath]: eventsApi.reducer,
     },
     middleware: (getDefaultMiddleware) =>
-        getDefaultMiddleware().concat(calenderApi.middleware),
+        getDefaultMiddleware().concat(eventsApi.middleware),
 });
